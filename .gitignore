@@ -1,0 +1,45 @@
+# Secrets
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Airflow
+airflow/logs/
+
+# Flink runtime state
+flink/checkpoints/*
+flink/savepoints/*
+
+# Logs and local files
+*.log
+.DS_Store
+
+# Credential backups and generated runtime SQL
+.env.pre-*
+.env.*
+!.env.example
+flink/jobs/*.runtime.sql
+
+# Local backups
+*.backup
+*.backup-*
+
+# Local cryptographic keys and certificates
+*.key
+*.pem
+*.crt
+*.p12
+*.pfx
+
+# Local Polaris key material
+polaris/keys/
+
+# Historical pre-change backups
+*.pre-*
+/0
+/FDS/

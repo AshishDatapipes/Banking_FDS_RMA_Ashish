@@ -1,0 +1,54 @@
+============================================================
+IBM AMLSim - DATA QUALITY VALIDATION
+============================================================
+
+1. RECORD COUNTS
+Accounts:     1,000
+Transactions: 117,533
+Alerts:       175
+
+2. TRANSACTION ID CHECKS
+Unique transaction IDs: 117,533
+Duplicate transaction IDs: 0
+
+3. ACCOUNT REFERENCE CHECKS
+Unique accounts: 1,000
+Unique sender accounts: 1,000
+Unique receiver accounts: 986
+Invalid sender references: 0
+Invalid receiver references: 0
+
+4. FRAUD DISTRIBUTION
+Fraud transactions: 175
+Non-fraud transactions: 117,358
+Fraud percentage: 0.1489%
+
+5. ALERT VALIDATION
+Alert records: 175
+Unique alert IDs: 40
+Unique transaction IDs referenced by alerts: 175
+Alert transaction IDs not found in transactions: 0
+Alert types: {'fan_in': 79, 'cycle': 96}
+
+6. TRANSACTION AMOUNT ANALYSIS
+Minimum amount: 0.00
+Median amount:  168.13
+Maximum amount: 11,475,748.00
+
+Top 5 transactions by amount:
+TX_ID=110734, Amount=11,475,748.00, Fraud=False, Timestamp=187
+TX_ID=115249, Amount=10,916,437.00, Fraud=False, Timestamp=195
+TX_ID=116347, Amount=10,916,434.00, Fraud=False, Timestamp=197
+TX_ID=117238, Amount=10,916,347.00, Fraud=False, Timestamp=199
+TX_ID=113469, Amount=9,838,572.00, Fraud=False, Timestamp=192
+
+7. SIMULATION TIMESTAMP ANALYSIS
+Minimum timestamp: 0
+Maximum timestamp: 199
+Distinct timestamps: 200
+Transactions per timestamp (first 10): {0: 306, 1: 451, 2: 398, 3: 587, 4: 711, 5: 595, 6: 622, 7: 650, 8: 495, 9: 556}
+
+============================================================
+VALIDATION COMPLETE
+Report saved to reports/data_quality_validation.txt
+============================================================

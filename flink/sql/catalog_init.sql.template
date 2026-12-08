@@ -1,0 +1,16 @@
+CREATE CATALOG rma_polaris WITH (
+    'type' = 'iceberg',
+    'catalog-impl' = 'org.apache.iceberg.rest.RESTCatalog',
+    'uri' = 'http://polaris:8181/api/catalog',
+    'warehouse' = 'rma_warehouse',
+    'credential' = '{{POLARIS_CREDENTIAL}}',
+    'scope' = 'PRINCIPAL_ROLE:ALL',
+    'oauth2-server-uri' = 'http://polaris:8181/api/catalog/v1/oauth/tokens',
+    'header.Polaris-Realm' = 'POLARIS',
+    'io-impl' = 'org.apache.iceberg.aws.s3.S3FileIO',
+    's3.endpoint' = 'http://rustfs:9000',
+    's3.region' = 'us-east-1',
+    's3.access-key-id' = '{{RUSTFS_ACCESS_KEY}}',
+    's3.secret-access-key' = '{{RUSTFS_SECRET_KEY}}',
+    's3.path-style-access' = 'true'
+);
